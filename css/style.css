@@ -53,5 +53,17 @@ footer{
     background: rgb(157, 224, 191);
     color: #d13030;
     text-align: center;
-    padding: 10px;
+    padding: 30px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    /* padding; 10px 20px; */
+    align-items: center;
+}
+
+.logo img{
+    width: 100px;
+    height:auto
 }

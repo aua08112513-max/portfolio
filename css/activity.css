@@ -1,0 +1,20 @@
+*{
+    margin: 60px;
+    padding: 50px;
+    justify-content: center;
+}
+.banner img {
+    max-width: 1000px;
+    height: auto;
+    justify-content: center;
+}
+.banner{
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+}
+div img{
+    max-width: 1000px;
+    height: auto;
+    justify-content: center;
+}
